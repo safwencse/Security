@@ -1,0 +1,15 @@
+Caesar Cipher (Shift 3):
+Wklv lv d vlpsoh vhsuhw phvvdjh wkdw xvhv d fdhvdu flskhu.
+(Plain: This is a simple secret message that uses a caesar cipher.)
+
+Substitution Cipher (Short, Random key):
+Gsv ozhg grnv R hzd gsvn, gsvb dviv ulillo ex ozhg.
+(Plain: The last time I saw them, they were follow by last.) -> This is Atbash actually, but good for testing simple subst.
+
+Hard Substitution (Long):
+Jrdneqoqsdypy py ekt yevzd xg qoqsdupof pogxrbqepxo ydyetby po xrztr ex yevzd ekt kpzzto qyntjey xg ekt ydyetby. Jrdneqoqsdypy py vytz ex mrtqjk jrdnexfrqnkpj ytjvrped ydyetby qoz fqpo qjjtyy ex ekt jxoetoey xg tojrdnetz btyyqfty, thto pg ekt jrdnexfrqnkpj ltd py voloxio. Po qzzpepxo ex bqektbqepjqs qoqsdypy xg jrdnexfrqnkpj qsfxrpekby, jrdneqoqsdypy pojsvzty ekt yevzd xg ypzt-jkqoots qeeqjly ekqe zx oxe eqrfte ekt itqlotyy xg ekt jrdnexfrqnkpj qsfxrpekby ektbytshty, mve ekt itqlotyy xg ektpr pbnstbtoeqepxo.
+(Plaintext starts: Cryptanalysis is the study...)
+
+Vigenere (Key: ARC):
+Tvl cj t kwvv crb cj t xocu.
+(Plain: This is a test and this is a code.)
